@@ -60,7 +60,7 @@ Hi, I'm **Yogesh Kumar**, an engineering student focused on shipping end-to-end 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📡 <a href="https://github.com/1461yogesh/Smart_Remote_X">SmartRemote X</a></h3>
+      <h3>📡 <a href="https://github.com/1461yogesh/Smart_Remote_X">Smart Remote X</a></h3>
       <p>ESP32-based IoT universal IR remote system replacing multiple appliance remotes with one smartphone-friendly dashboard that captures, decodes, stores, and transmits IR signals.</p>
       <p><code>ESP32</code> <code>Arduino C++</code> <code>IR</code> <code>JavaScript</code></p>
       <a href="https://smart-remote-x.netlify.app/">
@@ -93,7 +93,7 @@ Hi, I'm **Yogesh Kumar**, an engineering student focused on shipping end-to-end 
       <img src="https://img.shields.io/badge/Repo-Private-1E293B?style=flat-square" alt="Private Repository" />
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/1461yogesh/SavePass2">SavePass</a></h3>
+      <h3>🔐 <a href="https://github.com/1461yogesh/SavePass2">Save Pass</a></h3>
       <p>Secure password manager built to organize and protect digital credentials in one place with privacy-first, client-side encryption via the Web Crypto API.</p>
       <p><code>JavaScript</code> <code>Web Crypto API</code> <code>Supabase</code> <code>HTML</code></p>
       <a href="https://1461yogesh.github.io/SavePass2/">
