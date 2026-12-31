@@ -31,7 +31,7 @@ Hi, I'm **Yogesh Kumar**, a B.Tech **Electronics & Communication Engineering** s
 | **Full-Stack Web & Security** | Zero-build HTML/CSS/Vanilla JS apps, role-based ERPs, Supabase Auth + PostgreSQL RLS, Cloudflare Turnstile, Resend email workflows, and zero-knowledge Web Crypto API / WebAuthn vaults |
 | **Embedded & IoT** | Wi-Fi connected ESP32 & ESP8266 controllers, dual-node IR capture/decoding/transmission (VS1838B + NEC), 4-channel relay automation, and live DHT11 telemetry |
 | **Applied AI & Backend** | Python **FastAPI** backends, `scikit-learn` historical yield modeling, Open-Meteo weather tracking, `data.gov.in` mandi feeds, and optional Gemini AI integration |
-| **Industrial Training** | Completed the **Semiconductor High-Impact Learning Program (SHILP)** at **CSIR-CEERI, Pilani** (June 01 – June 12, 2026) |
+| **Credentials** | 7 verified certificates across CSIR–CEERI Pilani, BSERC, be10X, UC Irvine, IIT Bombay, Thetechunique Academy, and Google Cloud |
 
 > **Engineering Philosophy:** *Understand the problem → Build a working prototype → Test on real hardware & browsers → Keep iterating.*
 
@@ -141,15 +141,15 @@ Hi, I'm **Yogesh Kumar**, a B.Tech **Electronics & Communication Engineering** s
   <a href="https://github.com/1461yogesh?tab=repositories"><strong>Explore all repositories on GitHub →</strong></a>
 </p>
 
-## 🏅 Training, Certifications & Workshops
+## 🏅 Certifications
 
 <table>
   <tr>
     <td>
-      <strong>Certifications — Semiconductor High-Impact Learning Program (SHILP), CSIR-CEERI, Pilani</strong><br />
-      Official credential verification webpage for Yogesh Kumar's B.Tech SDP industrial training at CSIR–Central Electronics Engineering Research Institute, Pilani (<strong>June 01, 2026 – June 12, 2026</strong>). Responsive HTML/CSS/JS presentation with an interactive PDF viewer.<br /><br />
+      <strong>Certifications — Verified Credential Hub (7 Credentials)</strong><br />
+      Centralized credential verification hub featuring dedicated pages and document viewers for all 7 certificates earned by Yogesh Kumar across CSIR–CEERI Pilani, Bharat Space Education Research Centre, be10X, University of California Irvine, IIT Bombay, Thetechunique Academy, and Google Cloud.<br /><br />
       <a href="https://1461yogesh.github.io/Certifications/">
-        <img src="https://img.shields.io/badge/Verify-Certificate-0B2233?style=for-the-badge&logo=googlescholar&logoColor=F5B942" alt="Verify CEERI Certificate" />
+        <img src="https://img.shields.io/badge/View%20All-7%20Certificates-0B2233?style=for-the-badge&logo=googlescholar&logoColor=F5B942" alt="View All 7 Certificates" />
       </a>
       <a href="https://github.com/1461yogesh/Certifications">
         <img src="https://img.shields.io/badge/Repo-Certifications-181717?style=for-the-badge&logo=github&logoColor=white" alt="Certifications Repository" />
@@ -158,13 +158,15 @@ Hi, I'm **Yogesh Kumar**, a B.Tech **Electronics & Communication Engineering** s
   </tr>
 </table>
 
-| Credential / Workshop | Issuing Organization | Type / Date |
-|---|---|---|
-| **Internet of Things** | IIT Bombay | Coursera Certification |
-| **IoT and Embedded Systems** | University of California, Irvine | Coursera Certification |
-| **Generative AI** | Google Cloud | Coursera Certification |
-| **Defence Drone Technology & Integration Workshop** | Bharat Space Education Research Centre | 2-Day Workshop (Feb–Mar 2026) |
-| **Cyber Security Workshop** | Thetechunique Academy | Workshop (June 2025) |
+| Certificate | Issuing Organization | Date | Links |
+|---|---|---|---|
+| **Semiconductor High-Impact Learning Program (SHILP)** | CSIR–CEERI, Pilani | June 01 – June 12, 2026 | [View](https://1461yogesh.github.io/Certifications/ceeri-shilp/) |
+| **2-Day Defence Drone Technology and Integration Workshop** | Bharat Space Education Research Centre | Feb 28 – Mar 01, 2026 | [View](https://1461yogesh.github.io/Certifications/bserc-defence-drone/) |
+| **AI Tools and ChatGPT Workshop** | be10X | Feb 15, 2026 | [View](https://1461yogesh.github.io/Certifications/be10x-ai-tools/) · [Verify](https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971049519) |
+| **Introduction to the Internet of Things and Embedded Systems** | University of California, Irvine (Coursera) | Jan 29, 2026 | [View](https://1461yogesh.github.io/Certifications/uc-irvine-iot-embedded/) · [Verify](https://coursera.org/verify/I3EU47HPU19X) |
+| **Introduction to Internet of Things** | IIT Bombay (Coursera) | Jan 27, 2026 | [View](https://1461yogesh.github.io/Certifications/iit-bombay-iot/) · [Verify](https://coursera.org/verify/H74ZSM2C9IKT) |
+| **Cyber Security (2 Hours Workshop)** | Thetechunique Academy | Jun 18, 2025 | [View](https://1461yogesh.github.io/Certifications/cyber-security-workshop/) |
+| **Introduction to Generative AI** | Google Cloud (Coursera) | Mar 10, 2025 | [View](https://1461yogesh.github.io/Certifications/google-cloud-gen-ai/) · [Verify](https://coursera.org/verify/XCLP1NJF9253) |
 
 ## 🧰 Technical Stack
 

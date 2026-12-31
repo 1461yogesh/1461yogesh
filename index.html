@@ -908,6 +908,8 @@
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
       transition: border-color 0.2s ease, transform 0.2s ease;
     }
 
@@ -928,11 +930,54 @@
     .cred-mini h4 {
       font-size: 1rem;
       margin-bottom: 4px;
+      line-height: 1.35;
     }
 
     .cred-mini p {
       font-size: 0.85rem;
       color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .cred-links {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cred-link {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: var(--accent-bg);
+      border: 1px solid var(--border-strong);
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .cred-link:hover {
+      background: var(--accent);
+      color: #06131F;
+    }
+
+    body.light .cred-link:hover {
+      color: #FFFFFF;
+    }
+
+    .cred-link.secondary {
+      color: var(--text);
+      background: var(--bg-elevated);
+      border-color: var(--border);
+    }
+
+    .cred-link.secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--surface-hover);
     }
 
     .mit-pill {
@@ -1067,7 +1112,7 @@
               </div>
               <div>
                 <div class="cmd">$ status --shipped</div>
-                <div class="cmd-out">8 projects · SHILP @ CSIR-CEERI (2026)</div>
+                <div class="cmd-out">8 projects · 7 verified certificates</div>
               </div>
             </div>
           </div>
@@ -1096,7 +1141,7 @@
               <li><span class="bullet">→</span> Building role-based Supabase &amp; PostgreSQL RLS portals and zero-knowledge Web Crypto vaults</li>
               <li><span class="bullet">→</span> Shipping Python FastAPI backends, <code>scikit-learn</code> models, and optional Gemini AI integrations</li>
               <li><span class="bullet">→</span> Prototyping dual-node ESP32 IR remotes and ESP8266 home-automation telemetry dashboards</li>
-              <li><span class="bullet">→</span> Completed SHILP semiconductor training at CSIR-CEERI, Pilani (June 01 – June 12, 2026)</li>
+              <li><span class="bullet">→</span> Earned 7 verified credentials including SHILP at CSIR–CEERI Pilani, Coursera (IIT Bombay, UC Irvine, Google Cloud), BSERC, be10X, and Thetechunique Academy</li>
             </ul>
           </div>
 
@@ -1152,52 +1197,93 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <div class="section-tag mono">03 // Training & Certification</div>
-            <h2 class="section-title">Verified Credentials</h2>
+            <div class="section-tag mono">03 // Certifications</div>
+            <h2 class="section-title">Verified Credentials (7)</h2>
           </div>
         </div>
 
         <div class="cert-card">
           <div class="cert-emblem" aria-hidden="true">🏅</div>
           <div class="cert-meta">
-            <div class="cert-org mono">CSIR-CEERI, Pilani · June 01 – June 12, 2026</div>
-            <h3>Certifications — SHILP Credential Verification</h3>
+            <div class="cert-org mono">7 Credentials · Dedicated Verification Pages</div>
+            <h3>Certifications Hub — All Verified Credentials</h3>
             <p>
-              Official credential verification webpage for Yogesh Kumar's B.Tech training in the Semiconductor High-Impact Learning Program (SHILP)
-              at CSIR–Central Electronics Engineering Research Institute (CEERI), Pilani, with an embedded PDF viewer.
+              Centralized credential showcase with individual detail pages, interactive PDF/PNG viewers, and online verification links
+              across CSIR–CEERI Pilani, Bharat Space Education Research Centre, be10X, UC Irvine, IIT Bombay, Thetechunique Academy, and Google Cloud.
             </p>
           </div>
           <div class="cert-actions">
-            <a href="https://1461yogesh.github.io/Certifications/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Verify Certificate ↗</a>
+            <a href="https://1461yogesh.github.io/Certifications/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">View All (7) ↗</a>
             <a href="https://github.com/1461yogesh/Certifications" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
           </div>
         </div>
 
         <div class="cred-list-grid">
           <div class="cred-mini">
-            <div class="cred-tag mono">Coursera Certification</div>
-            <h4>Internet of Things</h4>
-            <p>IIT Bombay</p>
+            <div class="cred-tag mono">CSIR–CEERI, Pilani · Jun 01 – Jun 12, 2026</div>
+            <h4>Semiconductor High-Impact Learning Program (SHILP)</h4>
+            <p>SDP Industrial Training · Issued 12.06.2026</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/ceeri-shilp/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+            </div>
           </div>
+
           <div class="cred-mini">
-            <div class="cred-tag mono">Coursera Certification</div>
-            <h4>IoT and Embedded Systems</h4>
-            <p>University of California, Irvine</p>
+            <div class="cred-tag mono">BSERC (I-STEM) · Feb 28 – Mar 01, 2026</div>
+            <h4>2-Day Defence Drone Technology and Integration Workshop</h4>
+            <p>Bharat Space Education Research Centre</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/bserc-defence-drone/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+            </div>
           </div>
+
           <div class="cred-mini">
-            <div class="cred-tag mono">Coursera Certification</div>
-            <h4>Generative AI</h4>
-            <p>Google Cloud</p>
+            <div class="cred-tag mono">be10X · Feb 15, 2026</div>
+            <h4>AI Tools and ChatGPT Workshop</h4>
+            <p>AI presentations, data analysis, coding &amp; debugging</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/be10x-ai-tools/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+              <a href="https://certx.in/certificate/0270772f-3809-4400-b29b-1e1c61cd09971049519" target="_blank" rel="noopener noreferrer" class="cred-link secondary">Verify ↗</a>
+            </div>
           </div>
+
           <div class="cred-mini">
-            <div class="cred-tag mono">Workshop · Feb–Mar 2026</div>
-            <h4>Defence Drone Technology &amp; Integration</h4>
-            <p>Bharat Space Education Research Centre (2-Day)</p>
+            <div class="cred-tag mono">UC Irvine · Jan 29, 2026</div>
+            <h4>Introduction to the Internet of Things and Embedded Systems</h4>
+            <p>Coursera · ID: I3EU47HPU19X</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/uc-irvine-iot-embedded/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+              <a href="https://coursera.org/verify/I3EU47HPU19X" target="_blank" rel="noopener noreferrer" class="cred-link secondary">Verify ↗</a>
+            </div>
           </div>
+
           <div class="cred-mini">
-            <div class="cred-tag mono">Workshop · June 2025</div>
-            <h4>Cyber Security Workshop</h4>
-            <p>Thetechunique Academy</p>
+            <div class="cred-tag mono">IIT Bombay · Jan 27, 2026</div>
+            <h4>Introduction to Internet of Things</h4>
+            <p>Coursera · ID: H74ZSM2C9IKT</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/iit-bombay-iot/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+              <a href="https://coursera.org/verify/H74ZSM2C9IKT" target="_blank" rel="noopener noreferrer" class="cred-link secondary">Verify ↗</a>
+            </div>
+          </div>
+
+          <div class="cred-mini">
+            <div class="cred-tag mono">Thetechunique Academy · Jun 18, 2025</div>
+            <h4>Cyber Security (2 Hours Workshop)</h4>
+            <p>TTUSECURITY PVT LTD. · Certificate of Appreciation</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/cyber-security-workshop/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+            </div>
+          </div>
+
+          <div class="cred-mini">
+            <div class="cred-tag mono">Google Cloud · Mar 10, 2025</div>
+            <h4>Introduction to Generative AI</h4>
+            <p>Coursera · ID: XCLP1NJF9253</p>
+            <div class="cred-links">
+              <a href="https://1461yogesh.github.io/Certifications/google-cloud-gen-ai/" target="_blank" rel="noopener noreferrer" class="cred-link">View Details ↗</a>
+              <a href="https://coursera.org/verify/XCLP1NJF9253" target="_blank" rel="noopener noreferrer" class="cred-link secondary">Verify ↗</a>
+            </div>
           </div>
         </div>
       </div>
@@ -1281,7 +1367,7 @@
             <div class="section-tag mono">05 // Resume</div>
             <h3>Want the full engineering overview?</h3>
             <p>
-              Download my latest resume in PDF format covering my B.Tech education, CSIR-CEERI training,
+              Download my resume in PDF format covering my B.Tech education, CSIR–CEERI training, certifications,
               embedded hardware builds, and deployed web applications.
             </p>
           </div>
