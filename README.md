@@ -68,8 +68,8 @@ Hi, I'm **Yogesh Kumar**, a B.Tech **Electronics & Communication Engineering** s
       <h3>🏫 <a href="https://github.com/1461yogesh/SchoolSync">SchoolSync</a></h3>
       <p>Role-based School Management System (ERP) built with Vanilla JS &amp; Supabase for Nursery–Class 12. Features database-locked Single Admin, Teacher onboarding via Invite Codes &amp; Pre-Approved Emails, Student &amp; Parent portals, fee receipts, attendance, and printable report cards.</p>
       <p><code>Vanilla JS</code> <code>ES Modules</code> <code>Supabase</code> <code>PostgreSQL RLS</code> <code>build-env.mjs</code></p>
-      <a href="https://schoolssync.netlify.app/">
-        <img src="https://img.shields.io/badge/Live%20Demo-Netlify-0B2233?style=flat-square&logo=netlify&logoColor=42E8D4" alt="SchoolSync Live Demo" />
+      <a href="https://schoolsync-gules-two.vercel.app/">
+        <img src="https://img.shields.io/badge/Live%20Demo-Vercel-0B2233?style=flat-square&logo=vercel&logoColor=42E8D4" alt="SchoolSync Live Demo" />
       </a>
       <a href="https://github.com/1461yogesh/SchoolSync">
         <img src="https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github" alt="SchoolSync Source" />
