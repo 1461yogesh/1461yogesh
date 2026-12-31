@@ -4,11 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Yogesh Kumar | Hardware Meets Software</title>
-  <meta name="description" content="Portfolio of Yogesh Kumar — B.Tech engineering student building connected IoT hardware, full-stack web apps, and practical AI projects." />
+  <meta name="description" content="Portfolio of Yogesh Kumar — B.Tech ECE student (Minor in CSE) building full-stack Supabase/FastAPI web portals, zero-knowledge security tools, ESP32/ESP8266 IoT hardware, and applied AI." />
   <meta property="og:title" content="Yogesh Kumar | Hardware Meets Software" />
-  <meta property="og:description" content="B.Tech engineering student building IoT systems (ESP32/ESP8266), full-stack web apps (Supabase), and AI tools. Trained at CSIR-CEERI, Pilani." />
+  <meta property="og:description" content="B.Tech ECE student building ESP32/ESP8266 IoT systems, role-based Supabase web portals, zero-knowledge Web Crypto apps, and FastAPI/ML tools. Trained at CSIR-CEERI, Pilani." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://1461yogesh.github.io/1461yogesh/" />
+  <meta name="theme-color" content="#07111F" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -661,12 +662,6 @@
       border-top: 1px solid var(--border);
     }
 
-    .private-note {
-      font-size: 0.76rem;
-      color: var(--text-muted);
-      margin-left: auto;
-    }
-
     /* Certification Card */
     .cert-card {
       display: grid;
@@ -899,6 +894,57 @@
       transform: translateY(0);
     }
 
+
+    /* Secondary Credentials Grid */
+    .cred-list-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .cred-mini {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cred-mini:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .cred-mini .cred-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .cred-mini h4 {
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .cred-mini p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .mit-pill {
+      font-size: 0.72rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--amber-bg);
+      border: 1px solid rgba(245, 185, 66, 0.35);
+      color: var(--amber);
+      margin-left: auto;
+    }
+
     @media (max-width: 860px) {
       .hero-grid,
       .about-grid,
@@ -976,13 +1022,13 @@
             <span class="gradient-text">Hardware meets software.</span>
           </h1>
           <p class="hero-subtitle">
-            B.Tech engineering student & hands-on developer shipping connected IoT systems,
-            full-stack web applications, and applied AI tools.
+            B.Tech ECE student (Minor in CSE) at GLA University shipping full-stack Supabase &amp; FastAPI web portals,
+            zero-knowledge security apps, connected ESP32/ESP8266 IoT systems, and applied AI tools.
           </p>
 
           <div class="hero-cta">
             <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a href="https://1461yogesh.github.io/1461yogesh/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download Resume ↗</a>
+            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Download Resume ↗</a>
             <a href="https://github.com/1461yogesh" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub</a>
           </div>
 
@@ -1007,7 +1053,7 @@
               <img src="yogesh1.png" alt="Yogesh Kumar portrait" class="avatar" />
               <div class="profile-meta">
                 <h2>Yogesh Kumar</h2>
-                <p>ECE Student · IoT, Embedded & Full-Stack Web</p>
+                <p>B.Tech ECE (Minor CSE) · GLA University, Mathura</p>
               </div>
             </div>
             <div class="terminal-body mono">
@@ -1017,11 +1063,11 @@
               </div>
               <div>
                 <div class="cmd">$ focus --stack</div>
-                <div class="cmd-out muted">IoT · Full-Stack Web · Embedded · AI</div>
+                <div class="cmd-out muted">Full-Stack Web · Security · IoT · AI/ML</div>
               </div>
               <div>
                 <div class="cmd">$ status --shipped</div>
-                <div class="cmd-out">8 live projects · SHILP @ CSIR-CEERI</div>
+                <div class="cmd-out">8 projects · SHILP @ CSIR-CEERI (2026)</div>
               </div>
             </div>
           </div>
@@ -1047,10 +1093,10 @@
               and Python machine-learning applications.
             </p>
             <ul class="about-list">
-              <li><span class="bullet">→</span> Building full-stack web portals backed by Supabase and PostgreSQL</li>
-              <li><span class="bullet">→</span> Prototyping ESP32 / ESP8266 IoT devices with real-time web dashboards</li>
-              <li><span class="bullet">→</span> Shipping applied machine learning and Python decision tools</li>
-              <li><span class="bullet">→</span> Completed semiconductor training (SHILP) at CSIR-CEERI, Pilani</li>
+              <li><span class="bullet">→</span> Building role-based Supabase &amp; PostgreSQL RLS portals and zero-knowledge Web Crypto vaults</li>
+              <li><span class="bullet">→</span> Shipping Python FastAPI backends, <code>scikit-learn</code> models, and optional Gemini AI integrations</li>
+              <li><span class="bullet">→</span> Prototyping dual-node ESP32 IR remotes and ESP8266 home-automation telemetry dashboards</li>
+              <li><span class="bullet">→</span> Completed SHILP semiconductor training at CSIR-CEERI, Pilani (June 01 – June 12, 2026)</li>
             </ul>
           </div>
 
@@ -1092,8 +1138,8 @@
           <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
             <button class="filter-btn active" type="button" data-filter="all">All (8)</button>
             <button class="filter-btn" type="button" data-filter="web">Full-Stack Web (5)</button>
-            <button class="filter-btn" type="button" data-filter="iot">IoT & Hardware (2)</button>
-            <button class="filter-btn" type="button" data-filter="ai">AI & ML (1)</button>
+            <button class="filter-btn" type="button" data-filter="iot">IoT &amp; Hardware (2)</button>
+            <button class="filter-btn" type="button" data-filter="ai">AI &amp; ML (1)</button>
           </div>
         </div>
 
@@ -1114,16 +1160,44 @@
         <div class="cert-card">
           <div class="cert-emblem" aria-hidden="true">🏅</div>
           <div class="cert-meta">
-            <div class="cert-org mono">CSIR-CEERI, Pilani</div>
-            <h3>Semiconductor High-Impact Learning Program (SHILP)</h3>
+            <div class="cert-org mono">CSIR-CEERI, Pilani · June 01 – June 12, 2026</div>
+            <h3>Certifications — SHILP Credential Verification</h3>
             <p>
-              Completed B.Tech industrial training at CSIR-Central Electronics Engineering Research Institute (CEERI), Pilani,
-              backed by an official online credential verification webpage.
+              Official credential verification webpage for Yogesh Kumar's B.Tech training in the Semiconductor High-Impact Learning Program (SHILP)
+              at CSIR–Central Electronics Engineering Research Institute (CEERI), Pilani, with an embedded PDF viewer.
             </p>
           </div>
           <div class="cert-actions">
-            <a href="https://1461yogesh.github.io/Ceeri-Certificate/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Verify Certificate ↗</a>
-            <a href="https://github.com/1461yogesh/Ceeri-Certificate" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+            <a href="https://1461yogesh.github.io/Certifications/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Verify Certificate ↗</a>
+            <a href="https://github.com/1461yogesh/Certifications" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+          </div>
+        </div>
+
+        <div class="cred-list-grid">
+          <div class="cred-mini">
+            <div class="cred-tag mono">Coursera Certification</div>
+            <h4>Internet of Things</h4>
+            <p>IIT Bombay</p>
+          </div>
+          <div class="cred-mini">
+            <div class="cred-tag mono">Coursera Certification</div>
+            <h4>IoT and Embedded Systems</h4>
+            <p>University of California, Irvine</p>
+          </div>
+          <div class="cred-mini">
+            <div class="cred-tag mono">Coursera Certification</div>
+            <h4>Generative AI</h4>
+            <p>Google Cloud</p>
+          </div>
+          <div class="cred-mini">
+            <div class="cred-tag mono">Workshop · Feb–Mar 2026</div>
+            <h4>Defence Drone Technology &amp; Integration</h4>
+            <p>Bharat Space Education Research Centre (2-Day)</p>
+          </div>
+          <div class="cred-mini">
+            <div class="cred-tag mono">Workshop · June 2025</div>
+            <h4>Cyber Security Workshop</h4>
+            <p>Thetechunique Academy</p>
           </div>
         </div>
       </div>
@@ -1145,46 +1219,54 @@
             <div class="skill-pills">
               <span class="skill-pill">HTML5</span>
               <span class="skill-pill">CSS3</span>
-              <span class="skill-pill">JavaScript</span>
+              <span class="skill-pill">JavaScript (ES Modules)</span>
               <span class="skill-pill">Python</span>
               <span class="skill-pill">C</span>
               <span class="skill-pill">C++</span>
               <span class="skill-pill">Java</span>
+              <span class="skill-pill">SQL</span>
             </div>
           </div>
 
           <div class="card skill-group">
-            <h3><span style="color: var(--accent-2);">◈</span> Web & Databases</h3>
+            <h3><span style="color: var(--accent-2);">◈</span> Web, Backend &amp; Security</h3>
             <div class="skill-pills">
+              <span class="skill-pill">FastAPI</span>
               <span class="skill-pill">Supabase</span>
-              <span class="skill-pill">Supabase Auth</span>
-              <span class="skill-pill">PostgreSQL</span>
-              <span class="skill-pill">MySQL</span>
+              <span class="skill-pill">PostgreSQL (RLS)</span>
+              <span class="skill-pill">SQLite &amp; MySQL</span>
               <span class="skill-pill">Web Crypto API</span>
-              <span class="skill-pill">REST APIs</span>
+              <span class="skill-pill">WebAuthn &amp; TOTP</span>
+              <span class="skill-pill">Cloudflare Turnstile</span>
+              <span class="skill-pill">Resend</span>
+              <span class="skill-pill">WebSockets &amp; PWA</span>
             </div>
           </div>
 
           <div class="card skill-group">
-            <h3><span style="color: var(--amber);">⚡</span> Embedded & IoT</h3>
+            <h3><span style="color: var(--amber);">⚡</span> Embedded &amp; IoT</h3>
             <div class="skill-pills">
               <span class="skill-pill">ESP32</span>
               <span class="skill-pill">ESP8266 / NodeMCU</span>
-              <span class="skill-pill">Arduino</span>
-              <span class="skill-pill">IR Transceivers</span>
-              <span class="skill-pill">DHT11 & Relays</span>
+              <span class="skill-pill">Arduino IDE</span>
+              <span class="skill-pill">VS1838B &amp; NEC IR</span>
+              <span class="skill-pill">DHT11 Sensors</span>
+              <span class="skill-pill">4-Channel Relays</span>
             </div>
           </div>
 
           <div class="card skill-group">
-            <h3><span style="color: var(--accent);">❖</span> Deployment & Tools</h3>
+            <h3><span style="color: var(--accent);">❖</span> AI, Data &amp; Deployment</h3>
             <div class="skill-pills">
+              <span class="skill-pill">scikit-learn</span>
+              <span class="skill-pill">pandas &amp; NumPy</span>
+              <span class="skill-pill">Gemini API</span>
+              <span class="skill-pill">Open-Meteo</span>
+              <span class="skill-pill">Vercel</span>
               <span class="skill-pill">Netlify</span>
               <span class="skill-pill">Render</span>
               <span class="skill-pill">GitHub Pages</span>
-              <span class="skill-pill">Git & GitHub</span>
-              <span class="skill-pill">VS Code</span>
-              <span class="skill-pill">Machine Learning</span>
+              <span class="skill-pill">Git &amp; GitHub</span>
             </div>
           </div>
         </div>
@@ -1204,7 +1286,7 @@
             </p>
           </div>
           <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-            <a href="https://1461yogesh.github.io/1461yogesh/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume (PDF)</a>
+            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download Resume (PDF)</a>
             <a href="https://www.linkedin.com/in/yogesh-kumar-b44920296" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View LinkedIn ↗</a>
           </div>
         </div>
@@ -1288,10 +1370,11 @@
         title: 'SociagramX',
         category: 'web',
         categoryLabel: 'Full-Stack Web',
-        description: 'Modern social media platform where users connect, share posts, explore content, follow people, and interact through likes, comments, and messages.',
-        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase'],
-        repo: null,
+        description: 'Modern multi-page social media platform where users connect, share posts, Stories, and Reels, explore content, follow people, and interact through likes, comments, messages with attachments, notifications, bookmarks, creator tools, and safety controls.',
+        stack: ['HTML5', 'CSS3', 'JavaScript', 'Supabase', 'Turnstile'],
+        repo: 'https://github.com/1461yogesh/SociagramX',
         demo: 'https://sociagramx.netlify.app/',
+        license: null,
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
           <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#102D3B"/></linearGradient></defs>
           <rect width="400" height="225" fill="url(#g1)"/>
@@ -1303,14 +1386,15 @@
         </svg>`
       },
       {
-        id: 'krishimitra',
-        title: 'KrishiMitra AI',
+        id: 'krishimitra-ai',
+        title: 'KrishiMitra-AI',
         category: 'ai',
         categoryLabel: 'AI & Machine Learning',
-        description: 'Intelligent agriculture support system using machine learning to predict suitable crops, estimate crop yield, and help farmers make data-driven market decisions.',
-        stack: ['JavaScript', 'Python', 'Machine Learning'],
-        repo: null,
+        description: 'Intelligent agriculture support system (EN/HI) using machine learning to help farmers make data-driven decisions—predicting suitable crops, estimating historical district yields (1,915 series), checking Open-Meteo weather & mandi prices, cost/ROI, and optional Gemini AI chat.',
+        stack: ['FastAPI', 'Python', 'scikit-learn', 'Supabase', 'Gemini API'],
+        repo: 'https://github.com/1461yogesh/KrishiMitra-AI',
         demo: 'https://krishimitra-ai-rtcd.onrender.com/',
+        license: 'MIT',
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
           <defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07161B"/><stop offset="100%" stop-color="#10322C"/></linearGradient></defs>
           <rect width="400" height="225" fill="url(#g2)"/>
@@ -1319,21 +1403,66 @@
           <rect x="44" y="145" width="24" height="44" rx="4" fill="#34D399" fill-opacity="0.3"/>
           <rect x="78" y="128" width="24" height="61" rx="4" fill="#42E8D4" fill-opacity="0.35"/>
           <rect x="112" y="106" width="24" height="83" rx="4" fill="#F5B942" fill-opacity="0.4"/>
-          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">AGRI INTELLIGENCE // PYTHON ML</text>
+          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">AGRI INTELLIGENCE // FASTAPI + ML</text>
+        </svg>`
+      },
+      {
+        id: 'schoolsync',
+        title: 'SchoolSync',
+        category: 'web',
+        categoryLabel: 'Full-Stack Web',
+        description: 'Role-based School Management System (ERP) built with Vanilla JS & Supabase for Nursery–Class 12. Features database-locked Single Admin, Teacher onboarding via Invite Codes & Pre-Approved Emails, Student & Parent portals, fee receipts, attendance, and printable report cards.',
+        stack: ['Vanilla JS', 'ES Modules', 'Supabase', 'PostgreSQL RLS'],
+        repo: 'https://github.com/1461yogesh/SchoolSync',
+        demo: 'https://schoolssync.netlify.app/',
+        license: null,
+        thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071222"/><stop offset="100%" stop-color="#13294B"/></linearGradient></defs>
+          <rect width="400" height="225" fill="url(#g3)"/>
+          <polygon points="200,56 300,98 200,136 100,98" fill="#0B2233" stroke="#42E8D4" stroke-width="2.2"/>
+          <rect x="132" y="138" width="136" height="44" rx="8" fill="#06101A" stroke="#70B8FF" stroke-opacity="0.55"/>
+          <rect x="148" y="152" width="22" height="16" rx="3" fill="#42E8D4" fill-opacity="0.55"/>
+          <rect x="176" y="152" width="22" height="16" rx="3" fill="#70B8FF" fill-opacity="0.55"/>
+          <rect x="204" y="152" width="22" height="16" rx="3" fill="#F5B942" fill-opacity="0.55"/>
+          <rect x="232" y="152" width="20" height="16" rx="3" fill="#34D399" fill-opacity="0.55"/>
+          <line x1="300" y1="98" x2="300" y2="132" stroke="#F5B942" stroke-width="2.5"/>
+          <circle cx="300" cy="136" r="4" fill="#F5B942"/>
+          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">4-ROLE SCHOOL ERP // RLS PORTAL</text>
+        </svg>`
+      },
+      {
+        id: 'savepass',
+        title: 'SavePass',
+        category: 'web',
+        categoryLabel: 'Full-Stack Web',
+        description: 'Zero-knowledge password manager built with Vanilla JS & Supabase. Features client-side AES-256-GCM key wrapping, PBKDF2-SHA256 (310k), Recovery Key & Security Questions, built-in TOTP 2FA authenticator, WebAuthn PRF biometrics, HIBP audits, and offline PWA mode.',
+        stack: ['Vanilla JS', 'Web Crypto API', 'WebAuthn', 'TOTP', 'Supabase'],
+        repo: 'https://github.com/1461yogesh/SavePass',
+        demo: 'https://savepass-two.vercel.app/',
+        license: null,
+        thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
+          <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#12263A"/></linearGradient></defs>
+          <rect width="400" height="225" fill="url(#g4)"/>
+          <rect x="155" y="102" width="90" height="72" rx="12" fill="#0B2233" stroke="#42E8D4" stroke-width="2.5"/>
+          <path d="M174 102 V82 A26 26 0 0 1 226 82 V102" fill="none" stroke="#F5B942" stroke-width="3"/>
+          <circle cx="200" cy="134" r="7" fill="#42E8D4"/>
+          <rect x="197" y="138" width="6" height="16" rx="3" fill="#42E8D4"/>
+          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">ZERO-KNOWLEDGE VAULT // AES-GCM</text>
         </svg>`
       },
       {
         id: 'smart-remote-x',
-        title: 'Smart Remote X',
+        title: 'Smart_Remote_X',
         category: 'iot',
         categoryLabel: 'IoT & Hardware',
-        description: 'ESP32-based IoT universal IR remote control system replacing multiple appliance remotes with one smartphone-friendly dashboard that captures, decodes, stores, and transmits IR signals.',
-        stack: ['ESP32', 'Arduino C++', 'IR', 'JavaScript'],
+        description: 'ESP32-based IoT universal IR remote control system replacing multiple appliance remotes with one smartphone-friendly dashboard. Captures, decodes (VS1838B + NEC/hex), stores, and transmits IR signals for TV, AC, DTH, Fan, and Soundbar appliances.',
+        stack: ['ESP32', 'Arduino C++', 'VS1838B', 'NEC IR', 'JavaScript'],
         repo: 'https://github.com/1461yogesh/Smart_Remote_X',
         demo: 'https://smart-remote-x.netlify.app/',
+        license: null,
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
-          <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#0D273B"/></linearGradient></defs>
-          <rect width="400" height="225" fill="url(#g3)"/>
+          <defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#0D273B"/></linearGradient></defs>
+          <rect width="400" height="225" fill="url(#g5)"/>
           <rect x="76" y="76" width="88" height="88" rx="14" fill="#0B2233" stroke="#42E8D4" stroke-width="2"/>
           <text x="120" y="125" text-anchor="middle" fill="#42E8D4" font-family="monospace" font-size="14" font-weight="700">ESP32</text>
           <path d="M188 120 C208 92, 208 148, 228 120 S248 92, 268 120 S288 148, 308 120" fill="none" stroke="#F5B942" stroke-width="2.5"/>
@@ -1343,16 +1472,17 @@
       },
       {
         id: 'smart-home-sense',
-        title: 'Smart Home Sense',
+        title: 'Smart_Home_Sense',
         category: 'iot',
         categoryLabel: 'IoT & Hardware',
-        description: 'ESP8266-based home automation system with a mobile-friendly web dashboard to control appliances via a relay module and monitor temperature and humidity using a DHT11 sensor.',
-        stack: ['ESP8266', 'Arduino C++', 'DHT11', 'Relay', 'IoT'],
+        description: 'ESP8266-based home automation project with a mobile-friendly web dashboard to control appliances via a 4-channel relay module, monitor live temperature and humidity using a DHT11 sensor, and run threshold-based automatic fan control.',
+        stack: ['ESP8266', 'Arduino C++', 'DHT11', '4-Ch Relay', 'WebSockets'],
         repo: 'https://github.com/1461yogesh/Smart_Home_Sense',
         demo: 'https://smart-home-sense.netlify.app/',
+        license: null,
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
-          <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#081322"/><stop offset="100%" stop-color="#132B3B"/></linearGradient></defs>
-          <rect width="400" height="225" fill="url(#g4)"/>
+          <defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#081322"/><stop offset="100%" stop-color="#132B3B"/></linearGradient></defs>
+          <rect width="400" height="225" fill="url(#g6)"/>
           <path d="M88 126 L150 76 L212 126 V174 H88 Z" fill="#0B2233" stroke="#42E8D4" stroke-width="2"/>
           <rect x="236" y="84" width="114" height="40" rx="8" fill="#06101A" stroke="#70B8FF" stroke-opacity="0.6"/>
           <text x="252" y="109" fill="#70B8FF" font-family="monospace" font-size="13">TEMP: 26.4°C</text>
@@ -1363,13 +1493,14 @@
       },
       {
         id: 'kiran-tech',
-        title: 'Kiran Tech',
+        title: 'kiran-tech',
         category: 'web',
         categoryLabel: 'Full-Stack Web',
-        description: 'Full-stack industrial automation portal for PLC programming, robotics, mechanical fabrication, and automation components with client request tracking and an admin dashboard.',
-        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase'],
-        repo: null,
+        description: 'Full-stack industrial automation portal for PLC programming, robotics (ABB, FANUC, KUKA, Yaskawa), mechanical fabrication, and automation components. Clients can submit and track service requests, while an admin workspace handles updates via Supabase Realtime, Storage, and Resend emails.',
+        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase', 'Resend'],
+        repo: 'https://github.com/1461yogesh/kiran-tech',
         demo: 'https://kiran-tech.netlify.app/',
+        license: null,
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
           <defs><linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071326"/><stop offset="100%" stop-color="#112E51"/></linearGradient></defs>
           <rect width="400" height="225" fill="url(#g7)"/>
@@ -1384,53 +1515,15 @@
         </svg>`
       },
       {
-        id: 'savepass',
-        title: 'Save Pass',
-        category: 'web',
-        categoryLabel: 'Full-Stack Web',
-        description: 'Secure password manager designed to organize and protect digital credentials in one place with privacy-focused client-side encryption.',
-        stack: ['JavaScript', 'Web Crypto API', 'Supabase', 'HTML'],
-        repo: 'https://github.com/1461yogesh/SavePass2',
-        demo: 'https://1461yogesh.github.io/SavePass2/',
-        thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
-          <defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#12263A"/></linearGradient></defs>
-          <rect width="400" height="225" fill="url(#g5)"/>
-          <rect x="155" y="102" width="90" height="72" rx="12" fill="#0B2233" stroke="#42E8D4" stroke-width="2.5"/>
-          <path d="M174 102 V82 A26 26 0 0 1 226 82 V102" fill="none" stroke="#F5B942" stroke-width="3"/>
-          <circle cx="200" cy="134" r="7" fill="#42E8D4"/>
-          <rect x="197" y="138" width="6" height="16" rx="3" fill="#42E8D4"/>
-          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">CLIENT-SIDE VAULT // WEB CRYPTO</text>
-        </svg>`
-      },
-      {
-        id: 'student-record',
-        title: 'Student Record System',
-        category: 'web',
-        categoryLabel: 'Full-Stack Web',
-        description: 'CRUD academic data management system integrating Supabase for cloud-based storage, real-time record fetching, and database security.',
-        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase'],
-        repo: 'https://github.com/1461yogesh/Student-Record',
-        demo: 'https://1461yogesh.github.io/Student-Record/',
-        thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
-          <defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#102A3C"/></linearGradient></defs>
-          <rect width="400" height="225" fill="url(#g6)"/>
-          <rect x="74" y="64" width="252" height="114" rx="10" fill="#0B2233" stroke="#70B8FF" stroke-opacity="0.5"/>
-          <rect x="92" y="84" width="216" height="14" rx="4" fill="#42E8D4" fill-opacity="0.3"/>
-          <rect x="92" y="110" width="160" height="10" rx="4" fill="#70B8FF" fill-opacity="0.35"/>
-          <rect x="92" y="132" width="190" height="10" rx="4" fill="#9CB6C9" fill-opacity="0.25"/>
-          <rect x="92" y="154" width="130" height="10" rx="4" fill="#F5B942" fill-opacity="0.35"/>
-          <text x="24" y="34" fill="#9CB6C9" font-family="monospace" font-size="11">CLOUD CRUD // SUPABASE DB</text>
-        </svg>`
-      },
-      {
         id: 'supabase-auth-testing',
-        title: 'Supabase Auth Testing',
+        title: 'supabase-auth-testing',
         category: 'web',
         categoryLabel: 'Full-Stack Web',
-        description: 'Lightweight authentication sandbox for exploring and validating Supabase sign-up, sign-in, sign-out, session persistence, and protected pages.',
-        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase Auth'],
-        repo: null,
+        description: 'Lightweight project for exploring and validating Supabase authentication flows—including sign-up, sign-in, sign-out, session persistence, password recovery, email confirmation, OAuth login, and protected pages.',
+        stack: ['HTML', 'CSS', 'JavaScript', 'Supabase Auth', 'RLS'],
+        repo: 'https://github.com/1461yogesh/supabase-auth-testing',
         demo: 'https://supabase-auth-testing.netlify.app/',
+        license: null,
         thumb: `<svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg">
           <defs><linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#07111F"/><stop offset="100%" stop-color="#0E2936"/></linearGradient></defs>
           <rect width="400" height="225" fill="url(#g8)"/>
@@ -1465,7 +1558,10 @@
       grid.innerHTML = items.map((p) => {
         const repoAction = p.repo
           ? `<a href="${p.repo}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>`
-          : `<span class="private-note mono">Private repo</span>`;
+          : '';
+        const licenseBadge = p.license
+          ? `<span class="mit-pill mono">${p.license} License</span>`
+          : '';
 
         return `
           <article class="project-card">
@@ -1483,6 +1579,7 @@
               <div class="project-links">
                 <a href="${p.demo}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo ↗</a>
                 ${repoAction}
+                ${licenseBadge}
               </div>
             </div>
           </article>
